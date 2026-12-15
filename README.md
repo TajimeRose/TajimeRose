@@ -56,7 +56,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/project-1-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/contributions/project-1-light.svg">
-  <img src="./assets/contributions/project-1-dark.svg" alt="DEV-LIFE — Building. Project boards and React Flow diagrams in a Next.js 16, React 19, TypeScript, and Supabase workspace with Playwright E2E tests." width="100%">
+  <img src="./assets/contributions/project-1-dark.svg" alt="DEV-LIFE — Active. Project boards and React Flow diagrams in a Next.js 16, React 19, TypeScript, and Supabase workspace with Playwright E2E tests." width="100%">
 </picture>
 </a>
 
@@ -83,6 +83,35 @@
   <img src="./assets/contributions/project-4-dark.svg" alt="AI-health-analyze — Active. A Python and machine-learning project for preliminary symptom assessment and real-time meal calorie tracking." width="100%">
 </picture>
 </a>
+
+<details>
+<summary>What I build and explore</summary>
+
+- **Web Development:** Full-stack development with modern frameworks, from frontend interfaces to backend systems and APIs.
+- **AI & Automation:** Practical AI applications, intelligent workflows, and automation that makes software more efficient.
+- **Backend & Database:** Scalable backend systems, database architecture, and reliable data-driven applications.
+- **Developer Tools:** Tools and workflows that help developers build, test, and ship better software faster.
+
+I am interested in building practical systems that combine modern web development, automation, and AI. My goal is to understand how software can become smarter, more efficient, and more accessible while keeping me at the cutting edge of technology.
+
+</details>
+
+## Contribution Invaders
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/commit-invaders-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/commit-invaders.svg">
+  <img src="./assets/commit-invaders-dark.svg" alt="Commit Invaders" width="100%">
+</picture>
+
+<details>
+<summary>Recent public activity</summary>
+
+<!-- AUTO:ACTIVITY:START -->
+_Recent public activity will appear here after the workflow runs._
+<!-- AUTO:ACTIVITY:END -->
+
+</details>
 
 ## Links
 
@@ -125,38 +154,6 @@
   <img src="./assets/contributions/link-5-dark.svg" alt="X / Twitter" width="100%">
 </picture>
 </a>
-
-<details>
-<summary>What I build and explore</summary>
-
-- **Web Development:** Full-stack development with modern frameworks, from frontend interfaces to backend systems and APIs.
-- **AI & Automation:** Practical AI applications, intelligent workflows, and automation that makes software more efficient.
-- **Backend & Database:** Scalable backend systems, database architecture, and reliable data-driven applications.
-- **Developer Tools:** Tools and workflows that help developers build, test, and ship better software faster.
-
-I am interested in building practical systems that combine modern web development, automation, and AI. My goal is to understand how software can become smarter, more efficient, and more accessible while keeping me at the cutting edge of technology.
-
-</details>
-
-<details>
-<summary>Contribution Invaders</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/commit-invaders-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/commit-invaders.svg">
-  <img src="./assets/commit-invaders-dark.svg" alt="Commit Invaders" width="100%">
-</picture>
-
-</details>
-
-<details>
-<summary>Recent public activity</summary>
-
-<!-- AUTO:ACTIVITY:START -->
-_Recent public activity will appear here after the workflow runs._
-<!-- AUTO:ACTIVITY:END -->
-
-</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/footer-dark.svg">

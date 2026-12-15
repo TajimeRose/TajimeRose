@@ -39,7 +39,7 @@
   ],
   "projects": [
     {
-      "name": "DEV-LIFE", "url": "https://github.com/TajimeRose/DEV-LIFE", "homepage": "https://dev-life-five.vercel.app", "focus": "Developer workspace", "summary": "Project boards and React Flow diagrams in a Next.js 16, React 19, TypeScript, and Supabase workspace with Playwright E2E tests.", "heroLabel": "Building"
+      "name": "DEV-LIFE", "url": "https://github.com/TajimeRose/DEV-LIFE", "homepage": "https://dev-life-five.vercel.app", "focus": "Developer workspace", "summary": "Project boards and React Flow diagrams in a Next.js 16, React 19, TypeScript, and Supabase workspace with Playwright E2E tests.", "heroLabel": "Active"
     },
     {
       "name": "NongPlatoo.Ai", "url": "https://github.com/TajimeRose/NongPlatoo.Ai", "homepage": "", "focus": "AI travel assistant", "summary": "Flask, PostgreSQL, and OpenAI API support contextual recommendations and pgvector search, with MediaPipe face tracking and text-to-speech.", "heroLabel": "Completed"

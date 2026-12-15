@@ -27,10 +27,10 @@ export async function generateProfileReadme({ config, readmePath }) {
     section("Languages", image("languages", "Language share: 100 squares, one per percentage point") + "\n\n<sub>Share of language bytes across owned, non-fork public repos, rounded to whole percentages.</sub>"),
     section("Contribution streak", image("streak", "GitHub contribution calendar and longest streak in the displayed period")),
     section("Selected work", config.projects.slice(0,4).map((project,i) => linked(project.url, image(`project-${i+1}`, `${project.name} — ${project.heroLabel}. ${project.summary}`))).join("\n\n")),
-    section("Links", config.links.map((link,i) => linked(link.url, image(`link-${i+1}`, link.label))).join("\n\n")),
     `<details>\n<summary>What I build and explore</summary>\n\n${config.focus.map(item => `- **${item.name}:** ${item.description}`).join("\n")}\n\n${config.research.narrative}\n\n</details>`,
-    `<details>\n<summary>Contribution Invaders</summary>\n\n${picture("", "Commit Invaders", "./assets/commit-invaders-dark.svg", "./assets/commit-invaders.svg")}\n\n</details>`,
+    section("Contribution Invaders", picture("", "Commit Invaders", "./assets/commit-invaders-dark.svg", "./assets/commit-invaders.svg")),
     ...(config.activity.enabled ? [`<details>\n<summary>Recent public activity</summary>\n\n${ACTIVITY_START}\n${activity || "_Recent public activity will appear here after the workflow runs._"}\n${ACTIVITY_END}\n\n</details>`] : []),
+    section("Links", config.links.map((link,i) => linked(link.url, image(`link-${i+1}`, link.label))).join("\n\n")),
     image("footer", `Git push animation. ${config.footer}`),
   ];
   const output = parts.join("\n\n") + "\n";
