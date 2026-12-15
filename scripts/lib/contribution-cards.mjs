@@ -4,8 +4,8 @@ import { longestRun } from "./contribution-data.mjs";
 
 const width = 480;
 const themes = {
-  dark: { bg: "#0d1117", ink: "#f0f6fc", sub: "#9198a1", rim: "#30363d", levels: ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"], colors: ["#39d353", "#79c0ff", "#d2a8ff", "#ffa657", "#ff7b72", "#8b949e"] },
-  light: { bg: "#ffffff", ink: "#1f2328", sub: "#59636e", rim: "#d1d9e0", levels: ["#eff2f5", "#aceebb", "#4ac26b", "#2da44e", "#116329"], colors: ["#116329", "#0969da", "#8250df", "#9a6700", "#cf222e", "#59636e"] },
+  dark: { bg: "#0d1117", ink: "#f0f6fc", sub: "#9198a1", rim: "#30363d", levels: ["#161b22", "#4a1525", "#8e2238", "#ce3b51", "#ff687b"], colors: ["#ff687b", "#79c0ff", "#d2a8ff", "#ffa657", "#56d4c4", "#8b949e"] },
+  light: { bg: "#ffffff", ink: "#1f2328", sub: "#59636e", rim: "#d1d9e0", levels: ["#f4eff2", "#fac5ce", "#e98596", "#ce4059", "#a31535"], colors: ["#a31535", "#0969da", "#8250df", "#9a6700", "#087b70", "#59636e"] },
 };
 const font = {
   A:[14,17,17,31,17,17,17], E:[31,16,16,30,16,16,31], I:[31,4,4,4,4,4,31], J:[7,2,2,2,18,18,12], M:[17,27,21,21,17,17,17],
