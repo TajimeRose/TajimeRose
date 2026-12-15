@@ -5,7 +5,8 @@ This repository generates a public GitHub Profile README from structured configu
 ## Source of Truth
 
 - Edit public profile content in `profile.config.json`.
-- Generate assets with `npm run generate -- --source /absolute/path/to/portrait.png`.
+- Generate contribution cards with `npm run cards`, then regenerate the README with `npm run generate:readme`.
+- The cards use the public GitHub avatar; the optional legacy ASCII hero still uses a private input.
 - Do not hand-edit files in `assets/hero/`; they are generated.
 - A generated profile `README.md` contains a notice at the top. Regenerate it instead of manually changing generated sections.
 
@@ -28,7 +29,8 @@ For visual changes, render and inspect desktop/mobile plus dark/light SVG varian
 
 ## GitHub Profile Constraints
 
-- Keep the hero readable at GitHub's profile width.
-- Preserve `<picture>` sources for responsive dark/light variants.
+- Keep cards readable at GitHub's desktop and mobile profile widths.
+- Preserve `<picture>` sources for dark/light variants and reduced-motion styles inside SVGs.
 - Keep generated activity inside its bounded marker block.
-- Use new hash-based asset filenames when the portrait or configuration changes to avoid GitHub image caching.
+- Do not hand-edit SVGs in `assets/contributions/`; the scheduled refresh overwrites them.
+- Stack marks are from [Simple Icons](https://github.com/simple-icons/simple-icons/tree/14.15.0) (CC0; individual marks may be trademarked).

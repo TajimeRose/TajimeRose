@@ -3,13 +3,14 @@
   "profile": {
     "name": "TajimeRose",
     "username": "TajimeRose",
-    "headline": "Developer & Freeland Builder",
+    "headline": "Developer & Freelance Builder",
     "affiliation": "Bangkok University",
     "location": "Thailand",
     "status": "Learning / Building / Growing",
     "about": [
-      "I want to be the best programmer or software developer, versatile and capable of almost anything. I continuously improve myself, develop my skills, and refuse to be outmatched by AI.",
-      "Based in Thailand, I am currently pursuing a Bachelor's degree at Bangkok University while exploring programming languages, AI, web development, automation, databases, back-end systems, and more."
+      "Build web apps, backend systems, and tools for AI and automation.",
+      "Study computer science at Bangkok University, Thailand.",
+      "Take projects from early ideas through testing and release."
     ]
   },
   "research": {
@@ -38,12 +39,16 @@
   ],
   "projects": [
     {
-      "name": "My Portfolio",
-      "url": "https://github.com/TajimeRose/TajimeRose",
-      "homepage": "",
-      "focus": "Personal profile & projects",
-      "summary": "My GitHub profile showcasing my journey as a developer, current projects, and areas of exploration.",
-      "heroLabel": "Profile"
+      "name": "DEV-LIFE", "url": "https://github.com/TajimeRose/DEV-LIFE", "homepage": "https://dev-life-five.vercel.app", "focus": "Developer workspace", "summary": "Project boards and React Flow diagrams in a Next.js 16, React 19, TypeScript, and Supabase workspace with Playwright E2E tests.", "heroLabel": "Building"
+    },
+    {
+      "name": "NongPlatoo.Ai", "url": "https://github.com/TajimeRose/NongPlatoo.Ai", "homepage": "", "focus": "AI travel assistant", "summary": "Flask, PostgreSQL, and OpenAI API support contextual recommendations and pgvector search, with MediaPipe face tracking and text-to-speech.", "heroLabel": "Completed"
+    },
+    {
+      "name": "CRM-NongPlatoo", "url": "https://github.com/TajimeRose/CRM-NongPlatoo", "homepage": "", "focus": "Tourism CRM", "summary": "A React, TypeScript, and Tailwind CSS dashboard for tourism data, with TanStack Query caching and a PostgreSQL and SQLAlchemy backend.", "heroLabel": "Completed"
+    },
+    {
+      "name": "AI-health-analyze", "url": "https://github.com/TajimeRose/AI-health-analyze", "homepage": "", "focus": "Health ML prototype", "summary": "A Python and machine-learning project for preliminary symptom assessment and real-time meal calorie tracking.", "heroLabel": "Active"
     }
   ],
   "techStack": [
@@ -64,6 +69,8 @@
     "Ruby"
   ],
   "links": [
+    { "label": "Portfolio", "value": "TajimeRose", "url": "https://tajimerose-profile.vercel.app/", "logo": "", "color": "238636" },
+    { "label": "GitHub", "value": "TajimeRose", "url": "https://github.com/TajimeRose", "logo": "github", "color": "24292F" },
     {
       "label": "Email",
       "value": "wongsathon.witt@gmail.com",

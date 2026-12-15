@@ -67,7 +67,7 @@ export function validateConfig(config) {
   assert(Array.isArray(config.techStack) && config.techStack.length >= 1 && config.techStack.length <= 18, "techStack must contain 1 to 18 items.");
   config.techStack.forEach((item, index) => assertText(item, `techStack[${index}]`, 30));
 
-  assert(Array.isArray(config.links) && config.links.length >= 1 && config.links.length <= 4, "links must contain 1 to 4 items.");
+  assert(Array.isArray(config.links) && config.links.length >= 1 && config.links.length <= 6, "links must contain 1 to 6 items.");
   config.links.forEach((link, index) => {
     assertText(link?.label, `links[${index}].label`, 14);
     assertText(link?.value, `links[${index}].value`, 28);
